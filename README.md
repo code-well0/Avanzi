@@ -7,7 +7,7 @@ Avanzi is a full-stack web application that bridges the gap between hotels with 
 3. Secure Authentication – JWT-based login and protected routes.
 4. Real-Time Updates – Smooth client-server communication via REST APIs.
 5. Responsive UI – Fast and clean frontend built with React + Vite.
-6. Scalable Backend – Node.js + MongoDB for reliable data handling.
+6. Scalable Backend – Node.js
 
 # Tech Stack
 1. Frontend: React, Vite, TailwindCSS
